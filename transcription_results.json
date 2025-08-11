@@ -1,0 +1,23 @@
+{
+  "detected_languages": [
+    "hawaiian"
+  ],
+  "language_segments": {
+    "hawaiian": [
+      {
+        "start": 1.0,
+        "end": 3.0,
+        "text": " My name is Lavanya Chen."
+      },
+      {
+        "start": 5.0,
+        "end": 8.0,
+        "text": " わたしの年齢は21歳です。"
+      }
+    ]
+  },
+  "english_translations": {
+    "hawaiian": "My name is Lavanya Chen. I am 21 years old."
+  },
+  "full_transcript": "My name is Lavanya Chen. わたしの年齢は21歳です。"
+}

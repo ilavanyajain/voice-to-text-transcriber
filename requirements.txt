@@ -1,0 +1,7 @@
+openai-whisper
+openai
+librosa
+soundfile
+scipy
+FFmpeg
+python-dotenv
